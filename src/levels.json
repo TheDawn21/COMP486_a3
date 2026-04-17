@@ -1,0 +1,1296 @@
+{
+    "levels": [
+        {
+            "level": 1,
+            "enemySpawns": [
+                {
+                    "type": "hellHound",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 0
+                }
+            ] 
+        },
+        {
+            "level": 2,
+            "enemySpawns": [
+                {
+                    "type": "hellBeast",
+                    "x": 500,
+                    "y": 434,
+                    "spawnTime": 0
+                 }   
+            ]
+        },
+        {
+            "level": 3,
+            "enemySpawns": [
+                {
+                    "type": "hellHound",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 0
+                },
+                {
+                    "type": "hellHound",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 2000
+                },
+                {
+                    "type": "hellHound",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 4000
+                },
+                {
+                    "type": "hellHound",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 5000
+                }
+            ]
+        },
+        {
+            "level": 4,
+            "enemySpawns": [
+                {
+                    "type": "flamingSkull",
+                    "x": 970,
+                    "y": 300,
+                    "spawnTime": 0
+                },
+                {
+                    "type": "hellBeast",
+                    "x": 500,
+                    "y": 434,
+                    "spawnTime": 2000
+                },
+                {
+                    "type": "flamingSkull",
+                    "x": 970,
+                    "y": 300,
+                    "spawnTime": 2000
+                },
+                {
+                    "type": "hellHound",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 3000
+                },
+                {
+                    "type": "hellHound",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 4000
+                },
+                {
+                    "type": "hellHound",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 5000
+                }
+            ]
+        },
+        {
+            "level": 5,
+            "enemySpawns": [
+                {
+                    "type": "hellHound",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 0
+                },
+                {
+                    "type": "hellHound",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 1000
+                },
+                {
+                    "type": "hellHound",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 2000
+                },
+                {
+                    "type": "hellHound",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 3000
+                },
+                {
+                    "type": "hellHound",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 4000
+                },
+                {
+                    "type": "hellHound",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 5000
+                },
+                {
+                    "type": "ghost",
+                    "x": 920,
+                    "y": 300,
+                    "spawnTime": 5000
+                }
+            ]
+        },
+        {
+            "level": 6,
+            "enemySpawns": [
+                {
+                    "type": "hellBeast",
+                    "x": 675,
+                    "y": 420,
+                    "spawnTime": 0
+                },
+                {
+                    "type": "hellHound",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 0
+                },
+                {
+                    "type": "hellHound",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 2000
+                },
+                {
+                    "type": "ghost",
+                    "x": 920,
+                    "y": 300,
+                    "spawnTime": 2000
+                },
+                {
+                    "type": "hellHound",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 5000
+                },
+                {
+                    "type": "ghost",
+                    "x": 500,
+                    "y": 300,
+                    "spawnTime": 8000
+                },
+                {
+                    "type": "flamingSkull",
+                    "x": 970,
+                    "y": 300,
+                    "spawnTime": 8000
+                },
+                {
+                    "type": "hellHound",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 9000
+                },
+                {
+                    "type": "nightmare",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 9500
+                }
+            ] 
+        },
+        {
+            "level": 7,
+            "enemySpawns": [
+                {
+                    "type": "hellBeast",
+                    "x": 600,
+                    "y": 434,
+                    "spawnTime": 0
+                },
+                {
+                    "type": "ghost",
+                    "x": 920,
+                    "y": 400,
+                    "spawnTime": 0
+                },
+                {
+                    "type": "hellHound",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 4000
+                },
+                {
+                    "type": "flamingSkull",
+                    "x": 970,
+                    "y": 300,
+                    "spawnTime": 4000
+                },
+                {
+                    "type": "hellHound",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 7000
+                },
+                {
+                    "type": "hellHound",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 8000
+                },
+                {
+                    "type": "hellHound",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 9000
+                },
+                {
+                    "type": "ghost",
+                    "x": 720,
+                    "y": 300,
+                    "spawnTime": 14000
+                },
+                {
+                    "type": "hellBeast",
+                    "x": 720,
+                    "y": 434,
+                    "spawnTime": 14000
+                },
+                {
+                    "type": "flamingSkull",
+                    "x": 970,
+                    "y": 350,
+                    "spawnTime": 20000
+                },
+                {
+                    "type": "demon",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 20000
+                },
+                {
+                    "type": "nightmare",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 20000
+                }
+            ] 
+        },
+        {
+            "level": 8,
+            "enemySpawns": [
+                {
+                    "type": "flamingSkull",
+                    "x": 970,
+                    "y": 300,
+                    "spawnTime": 0
+                },
+                {
+                    "type": "flamingSkull",
+                    "x": 970,
+                    "y": 400,
+                    "spawnTime": 1500
+                },
+                {
+                    "type": "flamingSkull",
+                    "x": 970,
+                    "y": 200,
+                    "spawnTime": 3000
+                },
+                {
+                    "type": "ghost",
+                    "x": 920,
+                    "y": 300,
+                    "spawnTime": 6500
+                },
+                {
+                    "type": "demon",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 6000
+                },
+                {
+                    "type": "ghost",
+                    "x": 500,
+                    "y": 350,
+                    "spawnTime": 7500
+                },
+                {
+                    "type": "flamingSkull",
+                    "x": 950,
+                    "y": 400,
+                    "spawnTime": 9500
+                },
+                {
+                    "type": "flamingSkull",
+                    "x": 970,
+                    "y": 350,
+                    "spawnTime": 9500
+                },
+                {
+                    "type": "flamingSkull",
+                    "x": 970,
+                    "y": 300,
+                    "spawnTime": 9500
+                },
+                {
+                    "type": "flamingSkull",
+                    "x": 950,
+                    "y": 250,
+                    "spawnTime": 9500
+                },
+                {
+                    "type": "hellHound",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 12000
+                },
+                {
+                    "type": "hellHound",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 14000
+                },
+                {
+                    "type": "ghost",
+                    "x": 900,
+                    "y": 350,
+                    "spawnTime": 18000
+                },
+                {
+                    "type": "ghost",
+                    "x": 870,
+                    "y": 400,
+                    "spawnTime": 19500
+                },
+                {
+                    "type": "ghost",
+                    "x": 970,
+                    "y": 300,
+                    "spawnTime": 20500
+                }
+            ] 
+        },
+        {
+            "level": 9,
+            "enemySpawns": [
+                {
+                    "type": "nightmare",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 0
+                },
+                {
+                    "type": "hellHound",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 1500
+                },
+                {
+                    "type": "flamingSkull",
+                    "x": 970,
+                    "y": 250,
+                    "spawnTime": 2000
+                },
+                {
+                    "type": "hellBeast",
+                    "x": 620,
+                    "y": 434,
+                    "spawnTime": 4000
+                },
+                {
+                    "type": "demon",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 6000
+                },
+                {
+                    "type": "nightmare",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 8500
+                },
+                {
+                    "type": "hellHound",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 10500
+                },
+                {
+                    "type": "hellHound",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 11500
+                },
+                {
+                    "type": "ghost",
+                    "x": 820,
+                    "y": 420,
+                    "spawnTime": 13000
+                },
+                {
+                    "type": "nightmare",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 13000
+                },
+                {
+                    "type": "demon",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 14500
+                },
+                {
+                    "type": "hellHound",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 16000
+                },
+                {
+                    "type": "hellHound",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 18000
+                },
+                {
+                    "type": "ghost",
+                    "x": 970,
+                    "y": 350,
+                    "spawnTime": 18500
+                },
+                {
+                    "type": "ghost",
+                    "x": 970,
+                    "y": 250,
+                    "spawnTime": 19000
+                },
+                {
+                    "type": "demon",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 22000
+                },
+                {
+                    "type": "nightmare",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 23500
+                }
+            ] 
+        },
+        {
+            "level": 10,
+            "enemySpawns": [
+                {
+                    "type": "ghost",
+                    "x": 800,
+                    "y": 400,
+                    "spawnTime": 0
+                },
+                {
+                    "type": "ghost",
+                    "x": 850,
+                    "y": 350,
+                    "spawnTime": 0
+                },
+                {
+                    "type": "demon",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 0
+                },
+                {
+                    "type": "nightmare",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 3000
+                },
+                {
+                    "type": "flamingSkull",
+                    "x": 970,
+                    "y": 300,
+                    "spawnTime": 3000
+                },
+                {
+                    "type": "hellHound",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 7000
+                },
+                {
+                    "type": "hellHound",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 8500
+                },
+                {
+                    "type": "ghost",
+                    "x": 970,
+                    "y": 250,
+                    "spawnTime": 10000
+                },
+                {
+                    "type": "demon",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 13000
+                },
+                {
+                    "type": "nightmare",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 16000
+                },
+                {
+                    "type": "demon",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 21000
+                },
+                {
+                    "type": "ghost",
+                    "x": 920,
+                    "y": 400,
+                    "spawnTime": 28000
+                },
+                {
+                    "type": "ghost",
+                    "x": 900,
+                    "y": 350,
+                    "spawnTime": 28000
+                },
+                {
+                    "type": "ghost",
+                    "x": 920,
+                    "y": 300,
+                    "spawnTime": 28000
+                },
+                {
+                    "type": "demon",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 35000
+                },
+                {
+                    "type": "nightmare",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 38000
+                },
+                {
+                    "type": "demon",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 42000
+                },
+                {
+                    "type": "ghost",
+                    "x": 970,
+                    "y": 200,
+                    "spawnTime": 42000
+                },
+                {
+                    "type": "ghost",
+                    "x": 970,
+                    "y": 400,
+                    "spawnTime": 47000
+                },
+                {
+                    "type": "demon",
+                    "x": 970,
+                    "y": 500,
+                    "spawnTime": 47000
+                }
+            ] 
+        },
+        {
+            "level": 11,
+            "enemySpawns": [
+                {
+                    "type": "ghost",
+                    "x": 880,
+                    "y": 400,
+                    "spawnTime": 0
+                },
+                {
+                    "type": "ghost",
+                    "x": 920,
+                    "y": 350,
+                    "spawnTime": 0
+                },
+                {
+                    "type": "ghost",
+                    "x": 960,
+                    "y": 300,
+                    "spawnTime": 0
+                },
+                {
+                    "type": "ghost",
+                    "x": 920,
+                    "y": 250,
+                    "spawnTime": 0
+                },
+                {
+                    "type": "ghost",
+                    "x": 880,
+                    "y": 200,
+                    "spawnTime": 0
+                },
+                {
+                    "type": "nightmare",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 0
+                },
+                {
+                    "type": "demon",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 0
+                },
+                {
+                    "type": "flamingSkull",
+                    "x": 800,
+                    "y": 300,
+                    "spawnTime": 4000
+                },
+                {
+                    "type": "flamingSkull",
+                    "x": 960,
+                    "y": 300,
+                    "spawnTime": 4000
+                },
+                {
+                    "type": "flamingSkull",
+                    "x": 800,
+                    "y": 200,
+                    "spawnTime": 4000
+                },
+                {
+                    "type": "flamingSkull",
+                    "x": 960,
+                    "y": 200,
+                    "spawnTime": 4000
+                },
+                {
+                    "type": "demon",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 5000
+                },
+                {
+                    "type": "demon",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 7000
+                },
+                {
+                    "type": "hellBeast",
+                    "x": 660,
+                    "y": 420,
+                    "spawnTime": 8000
+                },
+                {
+                    "type": "hellBeast",
+                    "x": 450,
+                    "y": 434,
+                    "spawnTime": 8000
+                },
+                {
+                    "type": "ghost",
+                    "x": 920,
+                    "y": 400,
+                    "spawnTime": 10000
+                },{
+                    "type": "ghost",
+                    "x": 940,
+                    "y": 300,
+                    "spawnTime": 11000
+                },
+                {
+                    "type": "ghost",
+                    "x": 960,
+                    "y": 350,
+                    "spawnTime": 12000
+                },
+                {
+                    "type": "nightmare",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 15000
+                },
+                {
+                    "type": "demon",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 15000
+                },
+                {
+                    "type": "nightmare",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 18000
+                },
+                {
+                    "type": "demon",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 19000
+                },
+                {
+                    "type": "nightmare",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 21000
+                }
+            ]
+        },
+        {
+            "level": 12,
+            "enemySpawns": [
+                {
+                    "type": "flamingSkull",
+                    "x": 800,
+                    "y": 250,
+                    "spawnTime": 0
+                },
+                {
+                    "type": "flamingSkull",
+                    "x": 875,
+                    "y": 325,
+                    "spawnTime": 0
+                },
+                {
+                    "type": "flamingSkull",
+                    "x": 725,
+                    "y": 325,
+                    "spawnTime": 0
+                },
+                {
+                    "type": "flamingSkull",
+                    "x": 800,
+                    "y": 400,
+                    "spawnTime": 0
+                },
+                {
+                    "type": "nightmare",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 0
+                },
+                {
+                    "type": "hellHound",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 2500
+                },
+                {
+                    "type": "hellHound",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 4000
+                },
+                {
+                    "type": "hellHound",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 5500
+                },
+                {
+                    "type": "demon",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 8000
+                },
+                {
+                    "type": "ghost",
+                    "x": 920,
+                    "y": 250,
+                    "spawnTime": 8500
+                },
+                {
+                    "type": "hellBeast",
+                    "x": 400,
+                    "y": 434,
+                    "spawnTime": 10000
+                },
+                {
+                    "type": "demon",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 10000
+                },
+                {
+                    "type": "nightmare",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 11000
+                },
+                {
+                    "type": "hellBeast",
+                    "x": 620,
+                    "y": 420,
+                    "spawnTime": 12500
+                },
+                {
+                    "type": "flamingSkull",
+                    "x": 960,
+                    "y": 300,
+                    "spawnTime": 14000
+                },
+                {
+                    "type": "flamingSkull",
+                    "x": 920,
+                    "y": 350,
+                    "spawnTime": 14000
+                },{
+                    "type": "flamingSkull",
+                    "x": 880,
+                    "y": 400,
+                    "spawnTime": 14000
+                },
+                {
+                    "type": "ghost",
+                    "x": 860,
+                    "y": 250,
+                    "spawnTime": 18000
+                },
+                {
+                    "type": "ghost",
+                    "x": 800,
+                    "y": 450,
+                    "spawnTime": 18000
+                },
+                {
+                    "type": "nightmare",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 19000
+                },
+                {
+                    "type": "nightmare",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 21000
+                },
+                {
+                    "type": "ghost",
+                    "x": 600,
+                    "y": 300,
+                    "spawnTime": 23000
+                },
+                {
+                    "type": "demon",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 23000
+                },
+                {
+                    "type": "demon",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 25000
+                },
+                {
+                    "type": "demon",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 27000
+                }
+            ]
+        },
+        {
+            "level": 13,
+            "enemySpawns": [
+                {
+                    "type": "ghost",
+                    "x": 700,
+                    "y": 200,
+                    "spawnTime": 0
+                },
+                {
+                    "type": "flamingSkull",
+                    "x": 650,
+                    "y": 250,
+                    "spawnTime": 0
+                },
+                {
+                    "type": "flamingSkull",
+                    "x": 750,
+                    "y": 250,
+                    "spawnTime": 0
+                },
+                {
+                    "type": "ghost",
+                    "x": 750,
+                    "y": 225,
+                    "spawnTime": 3000
+                },
+                {
+                    "type": "flamingSkull",
+                    "x": 700,
+                    "y": 275,
+                    "spawnTime": 3000
+                },
+                {
+                    "type": "flamingSkull",
+                    "x": 800,
+                    "y": 275,
+                    "spawnTime": 3000
+                },
+                {
+                    "type": "ghost",
+                    "x": 800,
+                    "y": 250,
+                    "spawnTime": 5000
+                },
+                {
+                    "type": "flamingSkull",
+                    "x": 750,
+                    "y": 300,
+                    "spawnTime": 5000
+                },
+                {
+                    "type": "flamingSkull",
+                    "x": 850,
+                    "y": 300,
+                    "spawnTime": 5000
+                },
+                {
+                    "type": "nightmare",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 8000
+                },
+                {
+                    "type": "demon",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 9000
+                },
+                {
+                    "type": "ghost",
+                    "x": 500,
+                    "y": 350,
+                    "spawnTime": 11000
+                },
+                {
+                    "type": "demon",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 12500
+                },
+                {
+                    "type": "hellHound",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 15000
+                },
+                {
+                    "type": "hellHound",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 16000
+                },
+                {
+                    "type": "hellHound",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 17000
+                },{
+                    "type": "demon",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 20000
+                },
+                {
+                    "type": "ghost",
+                    "x": 700,
+                    "y": 300,
+                    "spawnTime": 20000
+                },
+                {
+                    "type": "ghost",
+                    "x": 550,
+                    "y": 200,
+                    "spawnTime": 22000
+                },
+                {
+                    "type": "demon",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 25000
+                },
+                {
+                    "type": "nightmare",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 25000
+                },
+                {
+                    "type": "flamingSkull",
+                    "x": 720,
+                    "y": 400,
+                    "spawnTime": 30000
+                },
+                {
+                    "type": "flamingSkull",
+                    "x": 780,
+                    "y": 360,
+                    "spawnTime": 30000
+                },
+                {
+                    "type": "flamingSkull",
+                    "x": 900,
+                    "y": 360,
+                    "spawnTime": 30000
+                },
+                {
+                    "type": "flamingSkull",
+                    "x": 960,
+                    "y": 400,
+                    "spawnTime": 30000
+                },
+                {
+                    "type": "demon",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 32500
+                },
+                {
+                    "type": "nightmare",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 34000
+                }
+            ]
+        },
+        {
+            "level": 14,
+            "enemySpawns": [
+                {
+                    "type": "ghost",
+                    "x": 800,
+                    "y": 250,
+                    "spawnTime": 500
+                },
+                {
+                    "type": "ghost",
+                    "x": 700,
+                    "y": 325,
+                    "spawnTime": 500
+                },
+                {
+                    "type": "ghost",
+                    "x": 730,
+                    "y": 400,
+                    "spawnTime": 500
+                },
+                {
+                    "type": "ghost",
+                    "x": 870,
+                    "y": 400,
+                    "spawnTime": 500
+                },
+                {
+                    "type": "ghost",
+                    "x": 900,
+                    "y": 325,
+                    "spawnTime": 500
+                },
+                {
+                    "type": "demon",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 0
+                },
+                {
+                    "type": "nightmare",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 0
+                },
+                {
+                    "type": "flamingSkull",
+                    "x": 960,
+                    "y": 250,
+                    "spawnTime": 3000
+                },
+                {
+                    "type": "flamingSkull",
+                    "x": 900,
+                    "y": 400,
+                    "spawnTime": 3000
+                },
+                {
+                    "type": "hellHound",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 5500
+                },
+                {
+                    "type": "hellHound",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 7000
+                },
+                {
+                    "type": "hellHound",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 8500
+                },
+                {
+                    "type": "hellBeast",
+                    "x": 620,
+                    "y": 420,
+                    "spawnTime": 10000
+                },
+                {
+                    "type": "hellBeast",
+                    "x": 400,
+                    "y": 434,
+                    "spawnTime": 10000
+                },
+                {
+                    "type": "demon",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 13000
+                },
+                {
+                    "type": "demon",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 15000
+                },{
+                    "type": "nightmare",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 15000
+                },
+                {
+                    "type": "demon",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 17000
+                },
+                {
+                    "type": "ghost",
+                    "x": 800,
+                    "y": 425,
+                    "spawnTime": 20000
+                },
+                {
+                    "type": "ghost",
+                    "x": 900,
+                    "y": 350,
+                    "spawnTime": 20000
+                },
+                {
+                    "type": "ghost",
+                    "x": 870,
+                    "y": 275,
+                    "spawnTime": 20000
+                },
+                {
+                    "type": "ghost",
+                    "x": 730,
+                    "y": 275,
+                    "spawnTime": 20000
+                },
+                {
+                    "type": "ghost",
+                    "x": 700,
+                    "y": 350,
+                    "spawnTime": 20000
+                },
+                {
+                    "type": "nightmare",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 23000
+                },
+                {
+                    "type": "demon",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 25000
+                },
+                {
+                    "type": "flamingSkull",
+                    "x": 960,
+                    "y": 300,
+                    "spawnTime": 26000
+                },
+                {
+                    "type": "flamingSkull",
+                    "x": 960,
+                    "y": 375,
+                    "spawnTime": 27000
+                },
+                {
+                    "type": "ghost",
+                    "x": 675,
+                    "y": 275,
+                    "spawnTime": 28500
+                },
+                {
+                    "type": "demon",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 30000
+                },
+                {
+                    "type": "nightmare",
+                    "x": 960,
+                    "y": 500,
+                    "spawnTime": 30000
+                }
+            ]
+        },
+        {
+            "level": 15,
+            "enemySpawns": [
+                {
+                    "type": "flamingSkull",
+                    "x": 800,
+                    "y": 425,
+                    "spawnTime": 1000
+                },
+                {
+                    "type": "flamingSkull",
+                    "x": 900,
+                    "y": 350,
+                    "spawnTime": 1000
+                },
+                {
+                    "type": "flamingSkull",
+                    "x": 870,
+                    "y": 275,
+                    "spawnTime": 1000
+                },
+                {
+                    "type": "flamingSkull",
+                    "x": 730,
+                    "y": 275,
+                    "spawnTime": 1000
+                },
+                {
+                    "type": "flamingSkull",
+                    "x": 700,
+                    "y": 350,
+                    "spawnTime": 1000
+                },
+                {
+                    "type": "boss1",
+                    "x": 960,
+                    "y": 440,
+                    "spawnTime": 10000
+                }
+            ]
+        },
+        {
+            "level": 16
+        }
+    ]
+}

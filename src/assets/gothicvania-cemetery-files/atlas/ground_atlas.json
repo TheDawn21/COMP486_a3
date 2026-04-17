@@ -1,0 +1,99 @@
+{
+    "frames": [
+        {
+            "filename": "hill",
+            "frame": {
+                "w": 112,
+                "h": 41,
+                "x": 0,
+                "y": 0
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "pillar",
+            "frame": {
+                "w": 32,
+                "h": 96,
+                "x": 0,
+                "y": 41
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "flat",
+            "frame": {
+                "w": 64,
+                "h": 41,
+                "x": 32,
+                "y": 41
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "slopedownl",
+            "frame": {
+                "w": 32,
+                "h": 48,
+                "x": 32,
+                "y": 82
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "slopedownr",
+            "frame": {
+                "w": 32,
+                "h": 48,
+                "x": 64,
+                "y": 82
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "image6",
+            "frame": {
+                "w": 24,
+                "h": 33,
+                "x": 112,
+                "y": 0
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "spikes",
+            "frame": {
+                "w": 32,
+                "h": 31,
+                "x": 96,
+                "y": 41
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        }
+    ],
+    "meta": {
+        "description": "Atlas generado con Atlas Packer Gamma V2",
+        "web": "https://gammafp.github.io/atlas-packer-phaser/"
+    }
+}

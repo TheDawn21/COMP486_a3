@@ -1,0 +1,229 @@
+{
+    "frames": [
+        {
+            "filename": "image1",
+            "frame": {
+                "w": 15,
+                "h": 18,
+                "x": 50,
+                "y": 54
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "image2",
+            "frame": {
+                "w": 15,
+                "h": 19,
+                "x": 20,
+                "y": 54
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "image3",
+            "frame": {
+                "w": 15,
+                "h": 19,
+                "x": 35,
+                "y": 54
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "image4",
+            "frame": {
+                "w": 15,
+                "h": 18,
+                "x": 65,
+                "y": 18
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            } 
+        },
+        {
+            "filename": "image5",
+            "frame": {
+                "w": 15,
+                "h": 15,
+                "x": 70,
+                "y": 36
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "image6",
+            "frame": {
+                "w": 16,
+                "h": 16,
+                "x": 26,
+                "y": 0
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "image7",
+            "frame": {
+                "w": 16,
+                "h": 18,
+                "x": 54,
+                "y": 36
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "image8",
+            "frame": {
+                "w": 18,
+                "h": 20,
+                "x": 16,
+                "y": 34
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "image9",
+            "frame": {
+                "w": 17,
+                "h": 20,
+                "x": 48,
+                "y": 0
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "image10",
+            "frame": {
+                "w": 19,
+                "h": 18,
+                "x": 65,
+                "y": 0
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "image11",
+            "frame": {
+                "w": 20,
+                "h": 20,
+                "x": 34,
+                "y": 34
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "image12",
+            "frame": {
+                "w": 20,
+                "h": 19,
+                "x": 0,
+                "y": 55
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "image13",
+            "frame": {
+                "w": 16,
+                "h": 21,
+                "x": 0,
+                "y": 34
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "image14",
+            "frame": {
+                "w": 16,
+                "h": 18,
+                "x": 65,
+                "y": 54
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "image15",
+            "frame": {
+                "w": 26,
+                "h": 17,
+                "x": 0,
+                "y": 0
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "image16",
+            "frame": {
+                "w": 25,
+                "h": 17,
+                "x": 0,
+                "y": 17
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "image17",
+            "frame": {
+                "w": 23,
+                "h": 17,
+                "x": 25,
+                "y": 17
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        } 
+    ],
+    "meta": {
+        "description": "Atlas generado con Atlas Packer Gamma V2",
+        "web": "https://gammafp.github.io/atlas-packer-phaser/"
+    }
+}

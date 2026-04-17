@@ -1,0 +1,359 @@
+{
+    "frames": [
+        {
+            "filename": "roof",
+            "frame": {
+                "w": 160,
+                "h": 83,
+                "x": 0,
+                "y": 0
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "tunnel",
+            "frame": {
+                "w": 96,
+                "h": 48,
+                "x": 0,
+                "y": 83
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "platformedgeleft1",
+            "frame": {
+                "w": 32,
+                "h": 72,
+                "x": 0,
+                "y": 131
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "platformedgeleft2",
+            "frame": {
+                "w": 32,
+                "h": 72,
+                "x": 32,
+                "y": 131
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "platformedgeright1",
+            "frame": {
+                "w": 32,
+                "h": 72,
+                "x": 64,
+                "y": 131
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "platformedgeright2",
+            "frame": {
+                "w": 32,
+                "h": 70,
+                "x": 96,
+                "y": 83
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "chaindecor",
+            "frame": {
+                "w": 16,
+                "h": 64,
+                "x": 128,
+                "y": 83
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "door",
+            "frame": {
+                "w": 48,
+                "h": 64,
+                "x": 160,
+                "y": 0
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "stairdown1",
+            "frame": {
+                "w": 32,
+                "h": 64,
+                "x": 160,
+                "y": 64
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "stairup3",
+            "frame": {
+                "w": 32,
+                "h": 64,
+                "x": 144,
+                "y": 128
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "platform",
+            "frame": {
+                "w": 48,
+                "h": 21,
+                "x": 96,
+                "y": 153
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "stairup2",
+            "frame": {
+                "w": 32,
+                "h": 41,
+                "x": 176,
+                "y": 128
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "stairdown2",
+            "frame": {
+                "w": 32,
+                "h": 41,
+                "x": 176,
+                "y": 169
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "largerock",
+            "frame": {
+                "w": 32,
+                "h": 38,
+                "x": 0,
+                "y": 203
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "platformsegment1",
+            "frame": {
+                "w": 32,
+                "h": 38,
+                "x": 32,
+                "y": 203
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "leftwall",
+            "frame": {
+                "w": 26,
+                "h": 32,
+                "x": 64,
+                "y": 210
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "middlewall",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 90,
+                "y": 210
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "platformsegment3",
+            "frame": {
+                "w": 32,
+                "h": 30,
+                "x": 122,
+                "y": 210
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "platformsegment2",
+            "frame": {
+                "w": 32,
+                "h": 22,
+                "x": 154,
+                "y": 210
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "platformsegment4",
+            "frame": {
+                "w": 32,
+                "h": 22,
+                "x": 96,
+                "y": 174
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "rightwall",
+            "frame": {
+                "w": 26,
+                "h": 32,
+                "x": 208,
+                "y": 0
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "stairdown3",
+            "frame": {
+                "w": 16,
+                "h": 25,
+                "x": 144,
+                "y": 83
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "stairup1",
+            "frame": {
+                "w": 16,
+                "h": 25,
+                "x": 128,
+                "y": 174
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "smallrock",
+            "frame": {
+                "w": 16,
+                "h": 22,
+                "x": 208,
+                "y": 32
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "bridge",
+            "frame": {
+                "w": 16,
+                "h": 21,
+                "x": 208,
+                "y": 54
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "wallblock1",
+            "frame": {
+                "w": 16,
+                "h": 16,
+                "x": 144,
+                "y": 108
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "wallblock2",
+            "frame": {
+                "w": 16,
+                "h": 16,
+                "x": 192,
+                "y": 64
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        }
+    ],
+    "meta": {
+        "description": "Atlas generado con Atlas Packer Gamma V2",
+        "web": "https://gammafp.github.io/atlas-packer-phaser/"
+    }
+}

@@ -1,0 +1,18 @@
+Defend the tower against waves of monstrosities and demons,
+
+When the level starts press the left mouse button to start your attack,
+your cursor dictates where the focus of your attack is and will
+only damage enemies where you are pointing. Your spell power is concentrated
+at the end so it will not damage enemies if hit in the middle of your attack.
+You can press the M key to cycle between your spells, there is an icon in the top left
+to show which one is currently active.
+
+You have heard rumours and reports about some of the enemies you see gathering on
+the horizon, reports of allies slain by wolf-like creatures that while not the fastest
+seem more durable than any wolf seen before. Rumours among the soldiers in the inn 
+about flashes of light and then balls of fire appearing from nowhere, and most bizarre 
+are the rumours of slow-moving winged beasts that breathe blue fire capable of melting 
+undamaged stone structures in one attack. But surely that can't be true, can it?
+
+You are the only person here capable of handling this coming threat. Can you 
+beat back the waves of enemies?
